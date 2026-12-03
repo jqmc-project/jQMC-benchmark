@@ -1,0 +1,72 @@
+&CONTROL
+    calculation   = 'scf'
+    prefix        = 'h_gamma'
+    outdir        = './out'
+    pseudo_dir    = './'
+    verbosity     = 'high'
+    tstress       = .false.
+    tprnfor       = .false.
+    disk_io       = 'medium'
+/
+&SYSTEM
+    ! Single isolated H2 molecule sanity-check at the Gamma point.
+    ! One H2 (2 H atoms) sits at the centre of a SIMPLE-CUBIC cell with
+    ! a = b = c = 10.00 Bohr (5.291772109 A). Cell volume = 1000 Bohr^3.
+    ! Bond length 1.4 Bohr (~0.741 A) along the z axis, molecule centred
+    ! at the cell centre (0.5, 0.5, 0.5) crystal. The 10 Bohr box gives
+    ! ~8.6 Bohr (~4.55 A) between an atom and its nearest periodic image,
+    ! so the molecule is effectively isolated -- this is the simplest
+    ! possible cross-check of the QE-AE and pyscf(open/PBC)-AE routes
+    ! before moving to the genuinely periodic / dense systems.
+    !
+    ! H.coulomb-ae.UPF is a true 1/r all-electron Coulomb potential
+    ! (Z_valence = 1 per H, no pseudization). 2 valence electrons total
+    ! -> 1 occupied band (RHF, paramagnetic, nspin=1). H2 is a closed-
+    ! shell molecular insulator so fixed occupations (no smearing).
+    !
+    ! ecutwfc=800 / ecutrho=3200 Ry: the 1/r cusp (the suggested cutoff
+    ! in the UPF is 0 because it is mathematically infinite -- a true
+    ! cusp can never be resolved exactly in a PW basis; the SCF energy
+    ! converges variationally as ecutwfc -> infinity). This high cutoff
+    ! keeps the PW reference tight enough that the jQMC PW branch is a
+    ! trustworthy lossless baseline.
+    ibrav         = 1
+    celldm(1)     = 10.00
+    nat           = 2
+    ntyp          = 1
+    nbnd          = 4
+    ecutwfc       = 800.0
+    ecutrho       = 3200.0
+    occupations   = 'fixed'
+    nspin         = 1
+    ! H.coulomb-ae.UPF was generated with functional="SLA PW PBX PBC"
+    ! (= PBE) in its header. Without input_dft here QE silently picks
+    ! up that UPF default and runs PBE, not the LDA-PZ we want; force
+    ! the override. For a true 1/r AE potential the UPF carries no
+    ! real XC information beyond the metadata tag, so the override is
+    ! physically safe -- QE will print an "input dft different from
+    ! the one read from PP files" warning, which is expected.
+    input_dft     = 'pz'
+    ! nosym + noinv keep the wavefunction unsymmetrised. At Gamma the
+    ! single k-point is already its own star (no folding to worry
+    ! about), but disabling symmetry guarantees jqmc's PW / spline
+    ! converter sees the full, un-reduced reciprocal-space grid.
+    nosym         = .true.
+    noinv         = .true.
+/
+&ELECTRONS
+    conv_thr      = 1.0d-8
+    mixing_beta   = 0.3
+    electron_maxstep = 200
+/
+ATOMIC_SPECIES
+    H  1.00794  H.coulomb-ae.UPF
+
+! Single H2 centred in the cubic cell, bond 1.4 Bohr along z:
+!   centre (0.5, 0.5, 0.5) crystal = (5.0, 5.0, 5.0) Bohr
+!   half-bond = 1.4 / (2 * 10.0) = 0.07 in fractional z
+ATOMIC_POSITIONS {crystal}
+    H  0.50000  0.50000  0.43000
+    H  0.50000  0.50000  0.57000
+
+K_POINTS {gamma}

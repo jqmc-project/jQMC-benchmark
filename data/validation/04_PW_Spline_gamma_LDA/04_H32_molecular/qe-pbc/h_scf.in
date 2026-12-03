@@ -1,0 +1,107 @@
+&CONTROL
+    calculation   = 'scf'
+    prefix        = 'h32'
+    outdir        = './out'
+    pseudo_dir    = './'
+    verbosity     = 'high'
+    tstress       = .false.
+    tprnfor       = .false.
+    disk_io       = 'medium'
+/
+&SYSTEM
+    ! Molecular hydrogen at rs = 1.5 Bohr, Gamma point.
+    ! 16 H2 molecules (32 H atoms) in a SIMPLE-CUBIC cell with
+    ! a = 4.060381 Ang = 7.673008 Bohr. The number density matches the
+    ! H128 metallic-hydrogen reference of 16PBC-force-check exactly
+    ! (n = 128 / 6.44545301173251^3 Ang^-3 = 0.4780 / Ang^3 -> rs = 1.5
+    ! Bohr; a_H32 = a_H128 * (32/128)^(1/3)). Unlike that H128 snapshot
+    ! (atomic / metallic, no well-defined molecules), this cell is a
+    ! deliberately MOLECULAR configuration: 16 intact H2 units with bond
+    ! length 1.4 Bohr (0.7408 Ang), random positions and orientations
+    ! (seed-0 random sequential packing), minimum intermolecular H-H
+    ! distance 1.200 Ang (2.268 Bohr). It is the molecular-crystal
+    ! counterpart of H128 at the same compression.
+    !
+    ! H.coulomb-ae.UPF is a true 1/r all-electron Coulomb potential
+    ! (Z_valence = 1 per H, no pseudization). 32 valence electrons total
+    ! -> 16 occupied bands (RHF, paramagnetic, nspin=1). At this
+    ! compression the molecular gap is small; if fixed-occupation SCF
+    ! struggles it is a sign the single-determinant trial is marginal
+    ! (see the smearing-vs-fixed note: a QMC determinant must come from
+    ! a fixed-occupation reference, never smearing).
+    !
+    ! ecutwfc=400 / ecutrho=1600 Ry: unified cutoff for the 13sanity
+    ! projection comparison. The FFT grid (set by ecutrho) must resolve
+    ! cc-pV5Z's tightest primitive (alpha=75): ecutrho=1600 gives
+    ! dx_min ~ 0.074 Bohr -> alpha_max_safe = 1/(2 dx_min^2) ~ 92 > 75,
+    ! so the pgto / pgto+pw projection no longer hits grid noise (the old
+    ! 1200 Ry grid resolved only alpha <= 68.8 and broke those branches).
+    ! 3200 Ry (the old 03H2 value) is overkill; 1600 is sufficient. The
+    ! 1/r AE cusp can never be resolved exactly in a PW basis (the SCF
+    ! energy converges variationally as ecutwfc -> infinity), so this is
+    ! a projection-fidelity floor, not an SCF-convergence knob.
+    ibrav         = 0
+    nat           = 32
+    ntyp          = 1
+    nbnd          = 20
+    ecutwfc       = 400.0
+    ecutrho       = 1600.0
+    occupations   = 'fixed'
+    nspin         = 1
+    ! Force LDA-PZ (SLA-PZ-NOGX-NOGC), matching pyscf xc='lda,pz'. The
+    ! UPF header tags PBE; without this override QE would silently run
+    ! PBE. For a true 1/r AE potential the override is physically safe.
+    input_dft     = 'pz'
+    ! nosym + noinv keep the wavefunction unsymmetrised so jqmc's PW /
+    ! spline converter sees the full, un-reduced reciprocal-space grid.
+    nosym         = .true.
+    noinv         = .true.
+/
+&ELECTRONS
+    conv_thr         = 1.0d-8
+    mixing_beta      = 0.3
+    electron_maxstep = 300
+/
+ATOMIC_SPECIES
+    H  1.00794  H.coulomb-ae.UPF
+
+CELL_PARAMETERS {angstrom}
+    4.060381   0.000000   0.000000
+    0.000000   4.060381   0.000000
+    0.000000   0.000000   4.060381
+
+ATOMIC_POSITIONS {crystal}
+    H    0.622346   0.344424   0.990591
+    H    0.651578   0.195150   0.091356
+    H    0.688441   0.769789   0.540953
+    H    0.524831   0.689204   0.546297
+    H    0.430706   0.935966   0.878158
+    H    0.540965   0.843010   0.989930
+    H    0.164177   0.832940   0.743547
+    H    0.003854   0.832349   0.830650
+    H    0.294468   0.221134   0.489934
+    H    0.377766   0.079425   0.410745
+    H    0.862308   0.451889   0.785125
+    H    0.035579   0.468202   0.730333
+    H    0.785832   0.472432   0.289348
+    H    0.833590   0.648519   0.287495
+    H    0.977558   0.019658   0.582621
+    H    0.981820   0.928311   0.424733
+    H    0.166919   0.610448   0.962535
+    H    0.277988   0.505047   0.061758
+    H    0.166076   0.521450   0.385829
+    H    0.048879   0.382728   0.403491
+    H    0.042831   0.193102   0.059098
+    H    0.144321   0.191416   0.907481
+    H    0.722677   0.172094   0.516780
+    H    0.594839   0.296011   0.556691
+    H    0.081421   0.893985   0.129389
+    H    0.250509   0.962180   0.122357
+    H    0.400560   0.669532   0.278785
+    H    0.539913   0.609219   0.177621
+    H    0.700510   0.036140   0.778466
+    H    0.834663   0.151130   0.823974
+    H    0.376015   0.402856   0.754651
+    H    0.432312   0.566756   0.811733
+
+K_POINTS {gamma}

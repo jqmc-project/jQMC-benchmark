@@ -1,0 +1,54 @@
+&CONTROL
+    calculation   = 'scf'
+    prefix        = 'oxygen'
+    outdir        = './'
+    pseudo_dir    = './'
+    verbosity     = 'high'
+    tstress       = .false.
+    tprnfor       = .false.
+    disk_io       = 'medium'
+/
+&SYSTEM
+    ! Solid-oxygen (alpha-O2-like) cell, 4 O atoms -- identical cell /
+    ! positions to ../pyscf-pbc/pyscf_pbc.py (and to the general-k HF twin
+    ! in 12sanity-check-pGTO-general-HF/Oxygen_cGTOs_kUHF).
+    ibrav         = 0
+    nat           = 4
+    ntyp          = 1
+    ! ccECP O: Z_valence = 6 -> 24 valence electrons. Spin-polarized:
+    ! tot_magnetization = 4 fixes N_up - N_dn = 4 (N_up = 14, N_dn = 10),
+    ! the same constraint as pyscf cell.spin = 4. With
+    ! occupations = 'fixed' QE REQUIRES tot_magnetization to be set.
+    ! nbnd = 16 leaves 2 up-channel virtuals; the jQMC LSDA converter
+    ! truncates both spins to the majority occupied count (14).
+    nbnd          = 16
+    nspin         = 2
+    tot_magnetization = 4.0
+    occupations   = 'fixed'
+    ecutwfc       = 300.0
+    ecutrho       = 1200.0
+    ! LDA: Slater exchange + Perdew-Zunger 1981 correlation
+    ! (SLA-PZ-NOGX-NOGC). Matches pyscf xc='lda,pz'.
+    input_dft     = 'pz'
+/
+&ELECTRONS
+    conv_thr         = 1.0d-8
+    mixing_beta      = 0.4
+    electron_maxstep = 200
+/
+ATOMIC_SPECIES
+    O   15.999  O.ccECP.upf
+
+CELL_PARAMETERS {angstrom}
+     5.40300000   0.00000000   0.00000000
+     0.00000000   3.42900000   0.00000000
+    -3.43801471   0.00000000   3.74799291
+
+ATOMIC_POSITIONS {angstrom}
+    O  -0.04514925   0.00000000   0.57344292
+    O   2.01013454   0.00000000   3.17454999
+    O   2.65635075   1.71450000   0.57344292
+    O  -0.69136546   1.71450000   3.17454999
+
+! Gamma-only -- the jQMC LSDA projector consumes wfcup1.hdf5 / wfcdw1.hdf5.
+K_POINTS {gamma}

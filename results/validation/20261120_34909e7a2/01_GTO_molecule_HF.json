@@ -1,0 +1,872 @@
+{
+ "check": "01_GTO_molecule_HF",
+ "jqmc_id": "20261120_34909e7a2",
+ "collected": "2026-12-03",
+ "source": "jqmc-bench/validation/01_GTO_molecule_HF/20261120_34909e7a2/miyabi-g",
+ "entries": [
+  {
+   "system": "01_water_sGTO_RHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -16.9449023451574,
+   "ref_energy_error": null,
+   "energy": -16.94447,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T14:05:52+09:00"
+  },
+  {
+   "system": "01_water_sGTO_RHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -16.9449023451574,
+   "ref_energy_error": null,
+   "energy": -16.94444,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T11:05:24+09:00"
+  },
+  {
+   "system": "02_water_pGTO_RHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -16.9450309201806,
+   "ref_energy_error": null,
+   "energy": -16.94409,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T14:05:58+09:00"
+  },
+  {
+   "system": "02_water_pGTO_RHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -16.9450309201806,
+   "ref_energy_error": null,
+   "energy": -16.94402,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T14:05:55+09:00"
+  },
+  {
+   "system": "03_O2_sGTO_UHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4457916747352,
+   "ref_energy_error": null,
+   "energy": -31.44462,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:22+09:00"
+  },
+  {
+   "system": "03_O2_sGTO_UHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4457916747352,
+   "ref_energy_error": null,
+   "energy": -31.44462,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T19:06:35+09:00"
+  },
+  {
+   "system": "04_O2_pGTO_UHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4467716514058,
+   "ref_energy_error": null,
+   "energy": -31.44712,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T01:07:20+09:00"
+  },
+  {
+   "system": "04_O2_pGTO_UHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4467716514058,
+   "ref_energy_error": null,
+   "energy": -31.44692,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T01:07:25+09:00"
+  },
+  {
+   "system": "05_O2_sGTO_ROHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4219454243058,
+   "ref_energy_error": null,
+   "energy": -31.42241,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T01:07:24+09:00"
+  },
+  {
+   "system": "05_O2_sGTO_ROHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4219454243058,
+   "ref_energy_error": null,
+   "energy": -31.42215,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T01:07:21+09:00"
+  },
+  {
+   "system": "06_O2_pGTO_ROHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4228634188565,
+   "ref_energy_error": null,
+   "energy": -31.42435,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T01:07:24+09:00"
+  },
+  {
+   "system": "06_O2_pGTO_ROHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4228634188565,
+   "ref_energy_error": null,
+   "energy": -31.42436,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T01:07:23+09:00"
+  },
+  {
+   "system": "07_N_sGTO_UHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63855813775754,
+   "ref_energy_error": null,
+   "energy": -9.63699,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:19+09:00"
+  },
+  {
+   "system": "07_N_sGTO_UHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63855813775754,
+   "ref_energy_error": null,
+   "energy": -9.63707,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:25+09:00"
+  },
+  {
+   "system": "08_N_pGTO_UHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63858578138811,
+   "ref_energy_error": null,
+   "energy": -9.63886,
+   "energy_error": 0.00094,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T21:06:48+09:00"
+  },
+  {
+   "system": "08_N_pGTO_UHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63858578138811,
+   "ref_energy_error": null,
+   "energy": -9.63901,
+   "energy_error": 0.00094,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T21:06:49+09:00"
+  },
+  {
+   "system": "09_N_sGTO_ROHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63386631933938,
+   "ref_energy_error": null,
+   "energy": -9.63352,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T22:07:22+09:00"
+  },
+  {
+   "system": "09_N_sGTO_ROHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63386631933938,
+   "ref_energy_error": null,
+   "energy": -9.63346,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T22:07:14+09:00"
+  },
+  {
+   "system": "10_N_pGTO_ROHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63386889830341,
+   "ref_energy_error": null,
+   "energy": -9.63274,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:19+09:00"
+  },
+  {
+   "system": "10_N_pGTO_ROHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63386889830341,
+   "ref_energy_error": null,
+   "energy": -9.63277,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:20+09:00"
+  },
+  {
+   "system": "11_Ar_sGTO_RHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -20.7796627674188,
+   "ref_energy_error": null,
+   "energy": -20.77981,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:11+09:00"
+  },
+  {
+   "system": "11_Ar_sGTO_RHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -20.7796627674188,
+   "ref_energy_error": null,
+   "energy": -20.77984,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:26+09:00"
+  },
+  {
+   "system": "12_Ar_pGTO_RHF",
+   "variant": "MCMC fp64",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -20.7796638405275,
+   "ref_energy_error": null,
+   "energy": -20.77792,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:14+09:00"
+  },
+  {
+   "system": "12_Ar_pGTO_RHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -20.7796638405275,
+   "ref_energy_error": null,
+   "energy": -20.77793,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T00:07:18+09:00"
+  },
+  {
+   "system": "01_water_sGTO_RHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -16.9449023451574,
+   "ref_energy_error": null,
+   "energy": -16.94528,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T05:24:39+09:00"
+  },
+  {
+   "system": "01_water_sGTO_RHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -16.9449023451574,
+   "ref_energy_error": null,
+   "energy": -16.94531,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T03:24:27+09:00"
+  },
+  {
+   "system": "02_water_pGTO_RHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -16.9450309201806,
+   "ref_energy_error": null,
+   "energy": -16.94515,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T13:04:36+09:00"
+  },
+  {
+   "system": "02_water_pGTO_RHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -16.9450309201806,
+   "ref_energy_error": null,
+   "energy": -16.9451,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T22:52:33+09:00"
+  },
+  {
+   "system": "03_O2_sGTO_UHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4457916747352,
+   "ref_energy_error": null,
+   "energy": -31.446,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T13:04:39+09:00"
+  },
+  {
+   "system": "03_O2_sGTO_UHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4457916747352,
+   "ref_energy_error": null,
+   "energy": -31.44619,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T22:52:31+09:00"
+  },
+  {
+   "system": "04_O2_pGTO_UHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4467716514058,
+   "ref_energy_error": null,
+   "energy": -31.4472,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T13:04:37+09:00"
+  },
+  {
+   "system": "04_O2_pGTO_UHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4467716514058,
+   "ref_energy_error": null,
+   "energy": -31.44721,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T13:04:41+09:00"
+  },
+  {
+   "system": "05_O2_sGTO_ROHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4219454243058,
+   "ref_energy_error": null,
+   "energy": -31.42182,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T13:04:40+09:00"
+  },
+  {
+   "system": "05_O2_sGTO_ROHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4219454243058,
+   "ref_energy_error": null,
+   "energy": -31.422,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T13:04:40+09:00"
+  },
+  {
+   "system": "06_O2_pGTO_ROHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4228634188565,
+   "ref_energy_error": null,
+   "energy": -31.42352,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T16:04:44+09:00"
+  },
+  {
+   "system": "06_O2_pGTO_ROHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -31.4228634188565,
+   "ref_energy_error": null,
+   "energy": -31.42337,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T16:04:44+09:00"
+  },
+  {
+   "system": "07_N_sGTO_UHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63855813775754,
+   "ref_energy_error": null,
+   "energy": -9.63815,
+   "energy_error": 0.00105,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T15:04:43+09:00"
+  },
+  {
+   "system": "07_N_sGTO_UHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63855813775754,
+   "ref_energy_error": null,
+   "energy": -9.63805,
+   "energy_error": 0.00105,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T15:04:40+09:00"
+  },
+  {
+   "system": "08_N_pGTO_UHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63858578138811,
+   "ref_energy_error": null,
+   "energy": -9.63743,
+   "energy_error": 0.00104,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T15:04:41+09:00"
+  },
+  {
+   "system": "08_N_pGTO_UHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63858578138811,
+   "ref_energy_error": null,
+   "energy": -9.63742,
+   "energy_error": 0.00104,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T15:04:40+09:00"
+  },
+  {
+   "system": "09_N_sGTO_ROHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63386631933938,
+   "ref_energy_error": null,
+   "energy": -9.63301,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T08:45:18+09:00"
+  },
+  {
+   "system": "09_N_sGTO_ROHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63386631933938,
+   "ref_energy_error": null,
+   "energy": -9.63294,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T17:04:45+09:00"
+  },
+  {
+   "system": "10_N_pGTO_ROHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63386889830341,
+   "ref_energy_error": null,
+   "energy": -9.63308,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T17:04:48+09:00"
+  },
+  {
+   "system": "10_N_pGTO_ROHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -9.63386889830341,
+   "ref_energy_error": null,
+   "energy": -9.63309,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T17:04:49+09:00"
+  },
+  {
+   "system": "11_Ar_sGTO_RHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -20.7796627674188,
+   "ref_energy_error": null,
+   "energy": -20.78009,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T19:04:53+09:00"
+  },
+  {
+   "system": "11_Ar_sGTO_RHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -20.7796627674188,
+   "ref_energy_error": null,
+   "energy": -20.77998,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-22T22:52:32+09:00"
+  },
+  {
+   "system": "12_Ar_pGTO_RHF",
+   "variant": "MCMC fp64",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -20.7796638405275,
+   "ref_energy_error": null,
+   "energy": -20.7808,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T19:04:54+09:00"
+  },
+  {
+   "system": "12_Ar_pGTO_RHF",
+   "variant": "MCMC mixed fp64/fp32",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "pyscf HF",
+   "ref_energy": -20.7796638405275,
+   "ref_energy_error": null,
+   "energy": -20.78079,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-21T19:04:52+09:00"
+  }
+ ]
+}

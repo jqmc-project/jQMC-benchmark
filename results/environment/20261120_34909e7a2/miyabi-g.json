@@ -1,0 +1,20 @@
+{
+ "machine": "miyabi-g",
+ "jqmc": "0.3.0a1",
+ "python": "3.11.15",
+ "jax": "0.10.2",
+ "jaxlib": "0.10.2",
+ "jax_cuda_plugin": "0.10.2",
+ "numpy": "2.4.6",
+ "mpi4py": "4.1.2",
+ "mpi_library": "Open MPI v4.1.6",
+ "rustc": null,
+ "nvidia_driver": "615.71.09",
+ "jax_devices": {
+  "backend": "gpu",
+  "devices": [
+   "NVIDIA GH200 120GB"
+  ]
+ },
+ "os": "Linux 5.14.0"
+}

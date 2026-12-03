@@ -1,0 +1,20 @@
+{
+ "machine": "genkai-c",
+ "jqmc": "0.3.0a1",
+ "python": "3.11.8",
+ "jax": "0.7.2",
+ "jaxlib": "0.7.2",
+ "jax_cuda_plugin": null,
+ "numpy": "2.4.6",
+ "mpi4py": "4.1.2",
+ "mpi_library": "Open MPI v4.1.6",
+ "rustc": "rustc 1.97.1",
+ "nvidia_driver": null,
+ "jax_devices": {
+  "backend": "cpu",
+  "devices": [
+   "cpu"
+  ]
+ },
+ "os": "Linux 4.18.0"
+}

@@ -1,0 +1,47 @@
+&CONTROL
+    calculation   = 'scf'
+    prefix        = 'methane'
+    outdir        = './'
+    pseudo_dir    = './'
+    verbosity     = 'high'
+    tstress       = .false.
+    tprnfor       = .false.
+    disk_io       = 'medium'
+/
+&SYSTEM
+    ! Simple-cubic simulation cell, a = 8.0 Ang = 15.1178 Bohr.
+    ! LDA-PZ comparison against pyscf-pbc. No MT correction; both codes
+    ! omit the G=0 Hartree term with a uniform compensating background,
+    ! so any residual is plane-wave (ecutwfc/ecutrho) vs aug-cc-pV5Z
+    ! Gaussian basis incompleteness only.
+    ibrav         = 1
+    celldm(1)     = 15.1178
+    nat           = 5
+    ntyp          = 2
+    nbnd          = 8
+    ecutwfc       = 300.0
+    ecutrho       = 1200.0
+    occupations   = 'fixed'
+    nspin         = 1
+    ! LDA: Slater exchange + Perdew-Zunger 1981 correlation
+    ! (SLA-PZ-NOGX-NOGC). Matches pyscf xc='lda,pz'.
+    input_dft     = 'pz'
+/
+&ELECTRONS
+    conv_thr         = 1.0d-8
+    mixing_beta      = 0.5
+    electron_maxstep = 200
+/
+ATOMIC_SPECIES
+    C   12.011  C.ccECP.upf
+    H    1.008  H.ccECP.upf
+
+ATOMIC_POSITIONS {angstrom}
+    C   4.00000000   4.00000000   4.00000000
+    H   4.62758500   4.62758500   4.62758500
+    H   3.37241500   3.37241500   4.62758500
+    H   3.37241500   4.62758500   3.37241500
+    H   4.62758500   3.37241500   3.37241500
+
+! Gamma-only -- the jQMC projector consumes wfc1.hdf5.
+K_POINTS {gamma}

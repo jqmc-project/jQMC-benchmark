@@ -1,0 +1,304 @@
+{
+ "check": "06_LRDMC_jastrow_independence",
+ "jqmc_id": "20261120_34909e7a2",
+ "collected": "2026-12-03",
+ "source": "jqmc-bench/validation/06_LRDMC_jastrow_independence/20261120_34909e7a2/miyabi-g",
+ "entries": [
+  {
+   "system": "01_water",
+   "variant": "a\u21920 J2(exp) vs no-Jastrow",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "no-Jastrow a\u21920",
+   "ref_energy": -17.234701172703,
+   "ref_energy_error": 0.0013588163134982,
+   "energy": -17.23419998292,
+   "energy_error": 0.0014282761510458,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-29T09:39:42+09:00",
+   "extrapolation": {
+    "no_jastrow": {
+     "points": [
+      {
+       "alat": 0.1,
+       "energy": -17.23654566268,
+       "energy_error": 0.0009341008327663
+      },
+      {
+       "alat": 0.2,
+       "energy": -17.242021201148,
+       "energy_error": 0.00066690016865386
+      },
+      {
+       "alat": 0.25,
+       "energy": -17.247956890663,
+       "energy_error": 0.00085953273315017
+      },
+      {
+       "alat": 0.3,
+       "energy": -17.254596054874,
+       "energy_error": 0.00049076650574555
+      }
+     ],
+     "polynomial_order": 2,
+     "energy": -17.234701172703,
+     "energy_error": 0.0013588163134982
+    },
+    "jastrow": {
+     "points": [
+      {
+       "alat": 0.1,
+       "energy": -17.236225185647,
+       "energy_error": 0.00092213742607499
+      },
+      {
+       "alat": 0.2,
+       "energy": -17.244056221606,
+       "energy_error": 0.0010163809115384
+      },
+      {
+       "alat": 0.25,
+       "energy": -17.246746511684,
+       "energy_error": 0.0012804134276932
+      },
+      {
+       "alat": 0.3,
+       "energy": -17.253476063274,
+       "energy_error": 0.00096873146801507
+      }
+     ],
+     "polynomial_order": 2,
+     "energy": -17.23419998292,
+     "energy_error": 0.0014282761510458
+    }
+   }
+  },
+  {
+   "system": "02_Si_primitive",
+   "variant": "a\u21920 J_DTN(u,\u03c7) vs no-Jastrow",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "no-Jastrow a\u21920",
+   "ref_energy": -7.3600688015869,
+   "ref_energy_error": 0.0010019581517235,
+   "energy": -7.3626627404966,
+   "energy_error": 0.0019862724873766,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-29T09:30:50+09:00",
+   "extrapolation": {
+    "no_jastrow": {
+     "points": [
+      {
+       "alat": 0.1,
+       "energy": -7.3611256391002,
+       "energy_error": 0.00059873805051167
+      },
+      {
+       "alat": 0.2,
+       "energy": -7.3649554177069,
+       "energy_error": 0.0013141038936359
+      },
+      {
+       "alat": 0.25,
+       "energy": -7.3648875312353,
+       "energy_error": 0.0010394792185945
+      },
+      {
+       "alat": 0.3,
+       "energy": -7.3666050747406,
+       "energy_error": 0.00096552614249792
+      }
+     ],
+     "polynomial_order": 2,
+     "energy": -7.3600688015869,
+     "energy_error": 0.0010019581517235
+    },
+    "jastrow": {
+     "points": [
+      {
+       "alat": 0.1,
+       "energy": -7.3628683466997,
+       "energy_error": 0.0013539933140783
+      },
+      {
+       "alat": 0.2,
+       "energy": -7.3613294125444,
+       "energy_error": 0.0014141818412898
+      },
+      {
+       "alat": 0.25,
+       "energy": -7.3633188883921,
+       "energy_error": 0.00082953677959875
+      },
+      {
+       "alat": 0.3,
+       "energy": -7.3617470453594,
+       "energy_error": 0.0020958460131352
+      }
+     ],
+     "polynomial_order": 2,
+     "energy": -7.3626627404966,
+     "energy_error": 0.0019862724873766
+    }
+   }
+  },
+  {
+   "system": "01_water",
+   "variant": "a\u21920 J2(exp) vs no-Jastrow",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "no-Jastrow a\u21920",
+   "ref_energy": -17.234793338019,
+   "ref_energy_error": 0.001678271361272,
+   "energy": -17.234695162307,
+   "energy_error": 0.0014660999952583,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-12-01T18:31:33+09:00",
+   "extrapolation": {
+    "no_jastrow": {
+     "points": [
+      {
+       "alat": 0.1,
+       "energy": -17.236088977983,
+       "energy_error": 0.0011664699067014
+      },
+      {
+       "alat": 0.2,
+       "energy": -17.242867984933,
+       "energy_error": 0.00088870168841254
+      },
+      {
+       "alat": 0.25,
+       "energy": -17.246618496616,
+       "energy_error": 0.00083047934492156
+      },
+      {
+       "alat": 0.3,
+       "energy": -17.255733633439,
+       "energy_error": 0.00094479211536426
+      }
+     ],
+     "polynomial_order": 2,
+     "energy": -17.234793338019,
+     "energy_error": 0.001678271361272
+    },
+    "jastrow": {
+     "points": [
+      {
+       "alat": 0.1,
+       "energy": -17.237059464889,
+       "energy_error": 0.00096487598958234
+      },
+      {
+       "alat": 0.2,
+       "energy": -17.245486136785,
+       "energy_error": 0.0012269960795981
+      },
+      {
+       "alat": 0.25,
+       "energy": -17.24872871889,
+       "energy_error": 0.0011246477149411
+      },
+      {
+       "alat": 0.3,
+       "energy": -17.255498536679,
+       "energy_error": 0.00112199756719
+      }
+     ],
+     "polynomial_order": 2,
+     "energy": -17.234695162307,
+     "energy_error": 0.0014660999952583
+    }
+   }
+  },
+  {
+   "system": "02_Si_primitive",
+   "variant": "a\u21920 J_DTN(u,\u03c7) vs no-Jastrow",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "no-Jastrow a\u21920",
+   "ref_energy": -7.3594680659353,
+   "ref_energy_error": 0.0015190282803484,
+   "energy": -7.3601467416057,
+   "energy_error": 0.0011572665774752,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-12-02T13:40:33+09:00",
+   "extrapolation": {
+    "no_jastrow": {
+     "points": [
+      {
+       "alat": 0.1,
+       "energy": -7.3613021148632,
+       "energy_error": 0.0010499854706312
+      },
+      {
+       "alat": 0.2,
+       "energy": -7.3635029253707,
+       "energy_error": 0.00075303198604575
+      },
+      {
+       "alat": 0.25,
+       "energy": -7.3661421939582,
+       "energy_error": 0.00064610634087053
+      },
+      {
+       "alat": 0.3,
+       "energy": -7.3643510350398,
+       "energy_error": 0.0013249101225153
+      }
+     ],
+     "polynomial_order": 2,
+     "energy": -7.3594680659353,
+     "energy_error": 0.0015190282803484
+    },
+    "jastrow": {
+     "points": [
+      {
+       "alat": 0.1,
+       "energy": -7.3609186151595,
+       "energy_error": 0.000776104227345
+      },
+      {
+       "alat": 0.2,
+       "energy": -7.3644818463005,
+       "energy_error": 0.0010448763988018
+      },
+      {
+       "alat": 0.25,
+       "energy": -7.3618374383738,
+       "energy_error": 0.00061740058959687
+      },
+      {
+       "alat": 0.3,
+       "energy": -7.3619407100577,
+       "energy_error": 0.001197606877163
+      }
+     ],
+     "polynomial_order": 2,
+     "energy": -7.3601467416057,
+     "energy_error": 0.0011572665774752
+    }
+   }
+  }
+ ]
+}
