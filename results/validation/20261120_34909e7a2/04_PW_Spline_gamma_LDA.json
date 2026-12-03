@@ -1,0 +1,656 @@
+{
+ "check": "04_PW_Spline_gamma_LDA",
+ "jqmc_id": "20261120_34909e7a2",
+ "collected": "2026-12-03",
+ "source": "jqmc-bench/validation/04_PW_Spline_gamma_LDA/20261120_34909e7a2/miyabi-g",
+ "entries": [
+  {
+   "system": "01_methane",
+   "variant": "qe-pw",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.8049,
+   "ref_energy_error": 0.001,
+   "energy": -7.8049,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-26T07:47:07+09:00"
+  },
+  {
+   "system": "01_methane",
+   "variant": "qe-bspline",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.8049,
+   "ref_energy_error": 0.001,
+   "energy": -7.80467,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T15:01:48+09:00"
+  },
+  {
+   "system": "01_methane",
+   "variant": "qe-pgto_pw_auto",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.8049,
+   "ref_energy_error": 0.001,
+   "energy": -7.80185,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T16:02:04+09:00"
+  },
+  {
+   "system": "02_silicon",
+   "variant": "qe-pw",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.2877,
+   "ref_energy_error": 0.00102,
+   "energy": -7.2877,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-26T14:50:55+09:00"
+  },
+  {
+   "system": "02_silicon",
+   "variant": "qe-bspline",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.2877,
+   "ref_energy_error": 0.00102,
+   "energy": -7.28747,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T15:01:49+09:00"
+  },
+  {
+   "system": "02_silicon",
+   "variant": "qe-pgto_pw_auto",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.2877,
+   "ref_energy_error": 0.00102,
+   "energy": -7.28777,
+   "energy_error": 0.00105,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T04:30:27+09:00"
+  },
+  {
+   "system": "03_H2",
+   "variant": "qe-pw",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -1.07001,
+   "ref_energy_error": 0.00103,
+   "energy": -1.07001,
+   "energy_error": 0.00103,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-26T06:11:52+09:00"
+  },
+  {
+   "system": "03_H2",
+   "variant": "qe-bspline",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -1.07001,
+   "ref_energy_error": 0.00103,
+   "energy": -1.07026,
+   "energy_error": 0.00104,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T04:30:29+09:00"
+  },
+  {
+   "system": "03_H2",
+   "variant": "qe-pgto_pw_auto",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -1.07001,
+   "ref_energy_error": 0.00103,
+   "energy": -1.06936,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T16:02:06+09:00"
+  },
+  {
+   "system": "04_H32_molecular",
+   "variant": "qe-pw",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": null,
+   "ref_energy_error": null,
+   "energy": null,
+   "energy_error": null,
+   "status": "running",
+   "note": "reference (lossless)",
+   "completed_at": null
+  },
+  {
+   "system": "04_H32_molecular",
+   "variant": "qe-bspline",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": null,
+   "ref_energy_error": null,
+   "energy": -16.13472,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-27T02:39:46+09:00"
+  },
+  {
+   "system": "04_H32_molecular",
+   "variant": "qe-pgto_pw_auto",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": null,
+   "ref_energy_error": null,
+   "energy": -16.14405,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-29T01:50:36+09:00"
+  },
+  {
+   "system": "05_H32_atomic",
+   "variant": "qe-pw",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": null,
+   "ref_energy_error": null,
+   "energy": null,
+   "energy_error": null,
+   "status": "running",
+   "note": "reference (lossless)",
+   "completed_at": null
+  },
+  {
+   "system": "05_H32_atomic",
+   "variant": "qe-bspline",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": null,
+   "ref_energy_error": null,
+   "energy": -15.43316,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-27T00:37:44+09:00"
+  },
+  {
+   "system": "05_H32_atomic",
+   "variant": "qe-pgto_pw_auto",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": null,
+   "ref_energy_error": null,
+   "energy": -15.44144,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-29T01:17:05+09:00"
+  },
+  {
+   "system": "06_oxygen",
+   "variant": "qe-pw",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -62.37562,
+   "ref_energy_error": 0.00099,
+   "energy": -62.37562,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-30T20:38:11+09:00"
+  },
+  {
+   "system": "06_oxygen",
+   "variant": "qe-bspline",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -62.37562,
+   "ref_energy_error": 0.00099,
+   "energy": -62.37524,
+   "energy_error": 0.00098,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T19:03:37+09:00"
+  },
+  {
+   "system": "06_oxygen",
+   "variant": "qe-pgto_pw_auto",
+   "device": "cpu",
+   "machine": "genkai-c",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -62.37562,
+   "ref_energy_error": 0.00099,
+   "energy": -62.36836,
+   "energy_error": 0.00098,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-29T00:31:33+09:00"
+  },
+  {
+   "system": "01_methane",
+   "variant": "qe-pw",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.8054,
+   "ref_energy_error": 0.00101,
+   "energy": -7.8054,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-26T10:44:53+09:00"
+  },
+  {
+   "system": "01_methane",
+   "variant": "qe-bspline",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.8054,
+   "ref_energy_error": 0.00101,
+   "energy": -7.80531,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T10:42:31+09:00"
+  },
+  {
+   "system": "01_methane",
+   "variant": "qe-pgto_pw_auto",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.8054,
+   "ref_energy_error": 0.00101,
+   "energy": -7.80235,
+   "energy_error": 0.00098,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T10:44:54+09:00"
+  },
+  {
+   "system": "02_silicon",
+   "variant": "qe-pw",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.28988,
+   "ref_energy_error": 0.00099,
+   "energy": -7.28988,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-26T14:45:23+09:00"
+  },
+  {
+   "system": "02_silicon",
+   "variant": "qe-bspline",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.28988,
+   "ref_energy_error": 0.00099,
+   "energy": -7.28975,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T15:43:05+09:00"
+  },
+  {
+   "system": "02_silicon",
+   "variant": "qe-pgto_pw_auto",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -7.28988,
+   "ref_energy_error": 0.00099,
+   "energy": -7.28753,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T15:00:24+09:00"
+  },
+  {
+   "system": "03_H2",
+   "variant": "qe-pw",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -1.06929,
+   "ref_energy_error": 0.00102,
+   "energy": -1.06929,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-26T19:23:27+09:00"
+  },
+  {
+   "system": "03_H2",
+   "variant": "qe-bspline",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -1.06929,
+   "ref_energy_error": 0.00102,
+   "energy": -1.0694,
+   "energy_error": 0.00101,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T19:23:26+09:00"
+  },
+  {
+   "system": "03_H2",
+   "variant": "qe-pgto_pw_auto",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -1.06929,
+   "ref_energy_error": 0.00102,
+   "energy": -1.07119,
+   "energy_error": 0.00098,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-26T20:46:26+09:00"
+  },
+  {
+   "system": "04_H32_molecular",
+   "variant": "qe-pw",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -16.13525,
+   "ref_energy_error": 0.00099,
+   "energy": -16.13525,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-30T06:10:28+09:00"
+  },
+  {
+   "system": "04_H32_molecular",
+   "variant": "qe-bspline",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -16.13525,
+   "ref_energy_error": 0.00099,
+   "energy": -16.13737,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-27T23:50:11+09:00"
+  },
+  {
+   "system": "04_H32_molecular",
+   "variant": "qe-pgto_pw_auto",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -16.13525,
+   "ref_energy_error": 0.00099,
+   "energy": -16.14372,
+   "energy_error": 0.00098,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-28T02:30:51+09:00"
+  },
+  {
+   "system": "05_H32_atomic",
+   "variant": "qe-pw",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -15.43492,
+   "ref_energy_error": 0.00099,
+   "energy": -15.43492,
+   "energy_error": 0.00099,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-29T22:07:09+09:00"
+  },
+  {
+   "system": "05_H32_atomic",
+   "variant": "qe-bspline",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -15.43492,
+   "ref_energy_error": 0.00099,
+   "energy": -15.43306,
+   "energy_error": 0.00098,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-28T08:08:19+09:00"
+  },
+  {
+   "system": "05_H32_atomic",
+   "variant": "qe-pgto_pw_auto",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -15.43492,
+   "ref_energy_error": 0.00099,
+   "energy": -15.44197,
+   "energy_error": 0.00098,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-28T14:42:53+09:00"
+  },
+  {
+   "system": "06_oxygen",
+   "variant": "qe-pw",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -62.3772,
+   "ref_energy_error": 0.001,
+   "energy": -62.3772,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "reference (lossless)",
+   "completed_at": "2026-11-28T23:21:11+09:00"
+  },
+  {
+   "system": "06_oxygen",
+   "variant": "qe-bspline",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -62.3772,
+   "ref_energy_error": 0.001,
+   "energy": -62.37504,
+   "energy_error": 0.00102,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-28T14:33:09+09:00"
+  },
+  {
+   "system": "06_oxygen",
+   "variant": "qe-pgto_pw_auto",
+   "device": "gpu",
+   "machine": "miyabi-g",
+   "version": "0.3.0a1",
+   "git_hash": [
+    "34909e7a26b7f9d8e3ecd89c6cccec09875c08f6"
+   ],
+   "ref_label": "qe-pw",
+   "ref_energy": -62.3772,
+   "ref_energy_error": 0.001,
+   "energy": -62.36847,
+   "energy_error": 0.001,
+   "status": "completed",
+   "note": "",
+   "completed_at": "2026-11-29T01:43:30+09:00"
+  }
+ ]
+}

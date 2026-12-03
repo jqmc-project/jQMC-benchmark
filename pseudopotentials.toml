@@ -1,0 +1,66 @@
+# Third-party pseudopotentials read by pw.x and jqmc-tool qe. The files are not kept in git:
+# python scripts/fetch_pseudopotentials.py downloads each one from `url`,
+# checks it against `sha256` (the upstream file, unmodified) and writes it at every path of `locations`
+# (relative to this directory).
+
+[[pseudopotential]]
+name = "C.ccECP.upf"
+url = "https://pseudopotentiallibrary.org/recipes/C/ccECP/C.ccECP.upf"
+sha256 = "9ebed68e0a068e6be03e3d8e22be181ec623a82028429b3cafb94400b84a1f61"
+locations = [
+  "data/validation/04_PW_Spline_gamma_LDA/01_methane/qe-pbc/C.ccECP.upf",
+  "data/validation/05_PW_Spline_general_LDA/01_methane/qe-pbc/C.ccECP.upf",
+]
+
+[[pseudopotential]]
+name = "H.ccECP.upf"
+url = "https://pseudopotentiallibrary.org/recipes/H/ccECP/H.ccECP.upf"
+sha256 = "78a28d6be9d42889474fa18c89516cfcb8a29f368cf862efa6a304855fb8f0b3"
+locations = [
+  "data/validation/04_PW_Spline_gamma_LDA/01_methane/qe-pbc/H.ccECP.upf",
+  "data/validation/05_PW_Spline_general_LDA/01_methane/qe-pbc/H.ccECP.upf",
+]
+
+[[pseudopotential]]
+name = "H.coulomb-ae.UPF"
+url = "https://pseudopotentials.quantum-espresso.org/upf_files/H.coulomb-ae.UPF"
+sha256 = "135c0d8fda51204c41a54e67c929654fd16f87ae447e6f2ab1e79c0479d5ff38"
+locations = [
+  "data/validation/04_PW_Spline_gamma_LDA/03_H2/qe-pbc/H.coulomb-ae.UPF",
+  "data/validation/04_PW_Spline_gamma_LDA/04_H32_molecular/qe-pbc/H.coulomb-ae.UPF",
+  "data/validation/04_PW_Spline_gamma_LDA/05_H32_atomic/qe-pbc/H.coulomb-ae.UPF",
+  "data/validation/05_PW_Spline_general_LDA/03_H2/qe-pbc/H.coulomb-ae.UPF",
+]
+
+[[pseudopotential]]
+name = "O.ccECP.upf"
+url = "https://pseudopotentiallibrary.org/recipes/O/ccECP/O.ccECP.upf"
+sha256 = "9960c094ca870fc3bed32b12713a71b5c2b8f8c70c0d3ff5f26395c3dd83f3a3"
+locations = [
+  "data/validation/04_PW_Spline_gamma_LDA/06_oxygen/qe-pbc/O.ccECP.upf",
+  "data/validation/05_PW_Spline_general_LDA/04_oxygen/qe-pbc/O.ccECP.upf",
+]
+
+[[pseudopotential]]
+name = "Si.ccECP.upf"
+url = "https://pseudopotentiallibrary.org/recipes/Si/ccECP/Si.ccECP.upf"
+sha256 = "2bc70b48b99ad54e258f0d33a2ce77da25a1e14c72dbd053537112524c95ec2f"
+locations = [
+  "data/benchmark/03_silicon/01_Si2/qe/Si.ccECP.upf",
+  "data/benchmark/03_silicon/02_Si8/qe/Si.ccECP.upf",
+  "data/benchmark/03_silicon/03_Si16/qe/Si.ccECP.upf",
+  "data/benchmark/03_silicon/04_Si32/qe/Si.ccECP.upf",
+  "data/benchmark/03_silicon/05_Si64/qe/Si.ccECP.upf",
+  "data/benchmark/03_silicon/Si.ccECP.upf",
+  "data/validation/04_PW_Spline_gamma_LDA/02_silicon/qe-pbc/Si.ccECP.upf",
+  "data/validation/05_PW_Spline_general_LDA/02_silicon/qe-pbc/Si.ccECP.upf",
+  "data/validation/08_comparison_mixed_and_full/02silicons/00_qe/Si.ccECP.upf",
+  "data/validation/08_comparison_mixed_and_full/02silicons/00_qe_t025/01_Si8/Si.ccECP.upf",
+  "data/validation/08_comparison_mixed_and_full/02silicons/00_qe_t025/02_Si16/Si.ccECP.upf",
+  "data/validation/08_comparison_mixed_and_full/02silicons/00_qe_t025/03_Si32/Si.ccECP.upf",
+  "data/validation/09_comparison_tiled_and_direct/00_qe/direct_gamma/Si.ccECP.upf",
+  "data/validation/09_comparison_tiled_and_direct/00_qe/direct_t025/Si.ccECP.upf",
+  "data/validation/09_comparison_tiled_and_direct/00_qe/tiled_gamma/Si.ccECP.upf",
+  "data/validation/09_comparison_tiled_and_direct/00_qe/tiled_t025/Si.ccECP.upf",
+  "data/validation/09_comparison_tiled_and_direct/Si.ccECP.upf",
+]

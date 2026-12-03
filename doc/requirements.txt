@@ -1,0 +1,6 @@
+# Sphinx documentation (doc/): pins as in jQMC and aiida-jqmc; matplotlib and numpy draw the figures of checks 06 and 07.
+sphinx >= 7.2, < 9.0
+myst-parser[linkify] >= 2.0, < 5.0
+sphinx-book-theme >= 1.1, < 2.0
+matplotlib
+numpy

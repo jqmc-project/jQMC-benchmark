@@ -1,0 +1,67 @@
+&CONTROL
+    calculation   = 'scf'
+    prefix        = 'oxygen'
+    outdir        = './'
+    pseudo_dir    = './'
+    verbosity     = 'high'
+    tstress       = .false.
+    tprnfor       = .false.
+    disk_io       = 'medium'
+/
+&SYSTEM
+    ! Solid-oxygen (alpha-O2-like) cell, 4 O atoms -- identical cell /
+    ! positions to ../pyscf-pbc/pyscf_pbc.py, to the Gamma LDA twin
+    ! (13sanity-check .../06oxygen) and to the general-k HF twin
+    ! (12sanity-check .../Oxygen_cGTOs_kUHF).
+    !
+    ! First spin-polarized general-k (UKS, nspin=2, k=[0.25,0.25,0.25])
+    ! QE -> jQMC converter check: exercises the complex-Bloch LSDA path
+    ! (wfcup/wfcdw at non-Gamma; dn channel = conj(beta^{+k}) on the -k
+    ! leaf per the BCS / TR-pair convention).
+    ibrav         = 0
+    nat           = 4
+    ntyp          = 1
+    ! ccECP O: Z_valence = 6 -> 24 valence electrons. Spin-polarized:
+    ! tot_magnetization = 4 fixes N_up - N_dn = 4 (N_up = 14, N_dn = 10),
+    ! the same constraint as pyscf cell.spin = 4. With
+    ! occupations = 'fixed' QE REQUIRES tot_magnetization to be set.
+    ! (Integer filling is also what the jQMC converter enforces -- no
+    ! grand-canonical TABC yet.)
+    nbnd          = 16
+    nspin         = 2
+    tot_magnetization = 4.0
+    occupations   = 'fixed'
+    ecutwfc       = 300.0
+    ecutrho       = 1200.0
+    ! LDA: Slater exchange + Perdew-Zunger 1981 correlation
+    ! (SLA-PZ-NOGX-NOGC). Matches pyscf xc='lda,pz'.
+    input_dft     = 'pz'
+    ! Keep the single general k-point unfolded (no symmetry folding, no
+    ! time-reversal pairing on the QE side).
+    nosym         = .true.
+    noinv         = .true.
+/
+&ELECTRONS
+    conv_thr         = 1.0d-8
+    mixing_beta      = 0.4
+    electron_maxstep = 200
+/
+ATOMIC_SPECIES
+    O   15.999  O.ccECP.upf
+
+CELL_PARAMETERS {angstrom}
+     5.40300000   0.00000000   0.00000000
+     0.00000000   3.42900000   0.00000000
+    -3.43801471   0.00000000   3.74799291
+
+ATOMIC_POSITIONS {angstrom}
+    O  -0.04514925   0.00000000   0.57344292
+    O   2.01013454   0.00000000   3.17454999
+    O   2.65635075   1.71450000   0.57344292
+    O  -0.69136546   1.71450000   3.17454999
+
+! General twist -- the jQMC LSDA projector consumes wfcup1.hdf5 / wfcdw1.hdf5
+! at k = (0.25, 0.25, 0.25) (crystal coordinates).
+K_POINTS {crystal}
+1
+    0.25  0.25  0.25  1.0

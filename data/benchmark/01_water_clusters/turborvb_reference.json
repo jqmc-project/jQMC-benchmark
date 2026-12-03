@@ -1,0 +1,162 @@
+{
+ "code": "TurboRVB",
+ "description": "TurboRVB reference runs of benchmark 01 (jQMC v0.2.2 paper code comparison, Genkai): same wave function as the jQMC benchmark (spherical GTOs), VMC and LRDMC (T-move, a = 0.3, fixed-number branching). elapsed_s excludes initialization; n_total/n_net are generations with/without the discarded warm-up bins.",
+ "orbitals": "sphe",
+ "precision": "fp64",
+ "machines": {
+  "cpu": {
+   "machine": "genkai-c",
+   "layout": "1 node: 120 MPI ranks x 1 thread, 1 walker per rank"
+  }
+ },
+ "reblocking": {
+  "mcmc": "forcevmc.sh 10 5 1",
+  "lrdmc_bra": "forcefn.sh 10 5 5 1"
+ },
+ "entries": [
+  {
+   "system": "01_H2O_1",
+   "device": "cpu",
+   "kind": "mcmc",
+   "status": "completed",
+   "energy": -17.217825295710938,
+   "energy_error": 0.0011043563000749062,
+   "elapsed_s": 1.15613007545471,
+   "n_total": 2690,
+   "n_net": 2650,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "01_H2O_1",
+   "device": "cpu",
+   "kind": "lrdmc_bra",
+   "status": "completed",
+   "energy": -17.23769231157286,
+   "energy_error": 0.0014183233657807579,
+   "elapsed_s": 2.93563294410706,
+   "n_total": 1760,
+   "n_net": 1720,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "02_H2O_2",
+   "device": "cpu",
+   "kind": "mcmc",
+   "status": "completed",
+   "energy": -34.435121501395535,
+   "energy_error": 0.0009978081765216887,
+   "elapsed_s": 8.31649017333984,
+   "n_total": 7450,
+   "n_net": 7410,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "02_H2O_2",
+   "device": "cpu",
+   "kind": "lrdmc_bra",
+   "status": "completed",
+   "energy": -34.49005709520753,
+   "energy_error": 0.0013215719551117238,
+   "elapsed_s": 28.5846168994904,
+   "n_total": 5520,
+   "n_net": 5480,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "03_H2O_4",
+   "device": "cpu",
+   "kind": "mcmc",
+   "status": "completed",
+   "energy": -68.86259136620589,
+   "energy_error": 0.0008300177696559257,
+   "elapsed_s": 175.696527004242,
+   "n_total": 27730,
+   "n_net": 27690,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "03_H2O_4",
+   "device": "cpu",
+   "kind": "lrdmc_bra",
+   "status": "completed",
+   "energy": -69.0118102665038,
+   "energy_error": 0.0009629189803602976,
+   "elapsed_s": 671.764726877213,
+   "n_total": 28350,
+   "n_net": 28310,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "04_H2O_6",
+   "device": "cpu",
+   "kind": "mcmc",
+   "status": "completed",
+   "energy": -103.28368960083446,
+   "energy_error": 0.0010336005117053747,
+   "elapsed_s": 451.739821910858,
+   "n_total": 28600,
+   "n_net": 28560,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "04_H2O_6",
+   "device": "cpu",
+   "kind": "lrdmc_bra",
+   "status": "completed",
+   "energy": -103.52667710178449,
+   "energy_error": 0.0012358934064201645,
+   "elapsed_s": 1799.67160797119,
+   "n_total": 27070,
+   "n_net": 27030,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "05_H2O_8",
+   "device": "cpu",
+   "kind": "mcmc",
+   "status": "completed",
+   "energy": -137.705503663773,
+   "energy_error": 0.0010901239584712823,
+   "elapsed_s": 1051.34299898148,
+   "n_total": 36270,
+   "n_net": 36230,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "05_H2O_8",
+   "device": "cpu",
+   "kind": "lrdmc_bra",
+   "status": "completed",
+   "energy": -138.05440635445066,
+   "energy_error": 0.0023727656797415566,
+   "elapsed_s": 1799.6514480114,
+   "n_total": 10140,
+   "n_net": 10100,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "06_H2O_20",
+   "device": "cpu",
+   "kind": "mcmc",
+   "status": "completed",
+   "energy": -343.9212642159696,
+   "energy_error": 0.0054411742697474145,
+   "elapsed_s": 1799.44200015068,
+   "n_total": 4340,
+   "n_net": 4300,
+   "turborvb_version": "1.0.0 (def81ed)"
+  },
+  {
+   "system": "06_H2O_20",
+   "device": "cpu",
+   "kind": "lrdmc_bra",
+   "status": "completed",
+   "energy": -345.181881134786,
+   "energy_error": 0.021927760297679722,
+   "elapsed_s": 1800.32256698608,
+   "n_total": 670,
+   "n_net": 630,
+   "turborvb_version": "1.0.0 (def81ed)"
+  }
+ ]
+}

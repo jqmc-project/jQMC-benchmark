@@ -1,0 +1,38 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+._*
+
+# raw calculation data (work dirs, restart.h5, outputs) is kept locally only
+work/*
+!work/README.md
+
+# site-specific settings (accounts, paths, ssh hosts) -- never commit
+local
+
+# per-check reference / legacy material (third-party tutorial data, old runs; large, site paths): local only
+data/**/98*/
+data/**/99*/
+
+# AiiDA: the database / repository and exported archives hold host names and paths -- never commit
+*.aiida
+# DFT logs (pyscf / pw.x *.out): remade by scripts/run_dft.py, local only (the reference energies are in results/)
+data/**/*.out
+# QE output directories (the silicon B-spline rebuild makes its own through AiiDA)
+data/**/*.save/
+# QE scratch in the outdir next to the inputs: wave-function files, the data-file copy, ./out/
+data/**/*.wfc[0-9]*
+data/**/*.mix[0-9]*
+data/validation/**/*.xml
+data/benchmark/**/qe/*.xml
+data/validation/**/qe-pbc/out/
+.ruff_cache/
+
+# third-party pseudopotentials: downloaded by scripts/fetch_pseudopotentials.py (pseudopotentials.toml), never committed
+*.upf
+*.UPF
+
+# No HDF5 in the repository: DFT outputs (TREXIO) and Hamiltonians are remade by the scripts (scripts/run_dft.py,
+# then jqmc-tool); an optimized Jastrow is kept as JSON (scripts/transplant_jastrow.py).
+data/**/*.h5

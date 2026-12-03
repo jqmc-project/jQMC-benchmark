@@ -1,0 +1,44 @@
+&CONTROL
+    calculation   = 'scf'
+    prefix        = 'silicon'
+    outdir        = './'
+    pseudo_dir    = './'
+    verbosity     = 'high'
+    disk_io       = 'medium'
+/
+&SYSTEM
+    ! fcc primitive cell, a = 5.381 Angstrom
+    ibrav         = 0
+    nat           = 2
+    ntyp          = 1
+    ! ccECP valence: Si = 4 -> 4 occupied bands (nspin = 1), plus 4 empty bands.
+    nbnd          = 8
+    ecutwfc       = 100.0
+    ecutrho       = 400.0
+    occupations   = 'fixed'
+    nspin         = 1
+    input_dft     = 'pz'
+    ! keep the single general k-point as given (no symmetry or time-reversal folding)
+    nosym         = .true.
+    noinv         = .true.
+/
+&ELECTRONS
+    conv_thr         = 1.0d-9
+    mixing_beta      = 0.5
+    electron_maxstep = 200
+/
+ATOMIC_SPECIES
+    Si  28.085  Si.ccECP.upf
+
+CELL_PARAMETERS {angstrom}
+       0.000000     2.690500     2.690500
+       2.690500     0.000000     2.690500
+       2.690500     2.690500     0.000000
+
+ATOMIC_POSITIONS {crystal}
+    Si  0.000000  0.000000  0.000000
+    Si  0.250000  0.250000  0.250000
+
+K_POINTS {crystal}
+1
+    0.14765  0.31115  0.45880  1.0

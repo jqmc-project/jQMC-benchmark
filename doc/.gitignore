@@ -1,0 +1,5 @@
+# written by scripts/make_docs.py at every build
+/validation/
+/benchmark/
+machines.md
+_build/
